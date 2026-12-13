@@ -1,11 +1,6 @@
-# Mintaka Cloud: bản dự phòng
+# Mintaka Cloud: ban du phong
 
-Repo này là bản dự phòng của vault Mintaka, chỉ chứa markdown và hàng đợi việc.
-Đọc `docs/fallback-spec.md` để biết đầy đủ quy tắc.
+Repo nay luu tai lieu va quy tac che do du phong.
+Vault va hang doi chinh nam tren Google Drive, xem `docs/fallback-rules.md`.
 
-## Quy tắc nhanh
-1. Tại một thời điểm chỉ một bên được ghi: `lock.json` ghi `machine` hoặc `cloud`.
-2. Cloud chỉ ghi khi máy không phản hồi quá 15 phút, và phải chuyển lock sang `cloud`.
-3. Khi máy bật lại, máy xử lý `queue/pending.md`, chuyển việc sang `queue/done.md`, rồi trả lock về `machine`.
-4. Lịch đăng công khai Nhiên Corner không chạy ở chế độ dự phòng cho đến khi anh Sang quyết định.
-5. Không xoá, không ghi đè dữ liệu thật. Mọi thay đổi có commit rõ ràng.
+Script dong bo git cu da duoc go bo (van con trong lich su git).
